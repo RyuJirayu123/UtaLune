@@ -8,13 +8,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v1.10.4/UtaLune-Setup-1.10.4.exe"><img src="media/download-windows.png" alt="ดาวน์โหลดตัวติดตั้ง Windows" width="256"></a>
-  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/android-v1.10.4/UtaLune-1.10.4.apk"><img src="media/download-android.png" alt="ดาวน์โหลด Android APK" width="256"></a>
+  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v1.11.0/UtaLune-Setup-1.11.0.exe"><img src="media/download-windows.png" alt="ดาวน์โหลดตัวติดตั้ง Windows" width="256"></a>
+  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/android-v1.11.0/UtaLune-1.11.0.apk"><img src="media/download-android.png" alt="ดาวน์โหลด Android APK" width="256"></a>
 </p>
 
 <p align="center">
-  <strong>Windows v1.10.4</strong> · Windows 10/11 แบบ 64-bit<br>
-  <strong>Android v1.10.4</strong> · Android 8.0 ขึ้นไป<br>
+  <strong>Windows v1.11.0</strong> · Windows 10/11 แบบ 64-bit<br>
+  <strong>Android v1.11.0</strong> · Android 8.0 ขึ้นไป<br>
   <a href="https://uta-lune-download.tuneddelta1.chatgpt.site">เว็บดาวน์โหลด</a> ·
   <a href="https://github.com/RyuJirayu123/UtaLune/releases/latest">มีอะไรใหม่</a> ·
   <a href="https://github.com/RyuJirayu123/UtaLune/releases">ดูทุกรุ่น</a> ·
@@ -38,9 +38,9 @@
 
 - **ฟังเฉพาะเสียง** — เพิ่มลิงก์ YouTube แล้วสตรีมเพลงผ่านแอป
 - **จัดเพลงในแบบของคุณ** — สร้างเพลย์ลิสต์ ค้นหาเพลง สุ่มเพลง และเล่นวน
-- **เพลงชุดเดียวกันทั้งมือถือและคอม** — ใช้บัญชีเดียวกันเพื่อซิงก์เพลย์ลิสต์
-- **ฟังพร้อมเนื้อเพลง** — แสดงเนื้อเพลงตามเวลาและคำอ่านเมื่อแหล่งข้อมูลรองรับ
-- **เลือกบรรยากาศได้** — ธีมสว่าง/มืด พร้อมเครื่องเล่นเต็มจอและพื้นหลังจากปกเพลง
+- **เพลงชุดเดียวกันทั้งมือถือและคอม** — เข้าสู่ระบบด้วย Google เพื่อซิงก์เพลย์ลิสต์ข้ามเครื่อง และสลับบัญชีได้ปลอดภัย
+- **ฟังพร้อมเนื้อเพลง & โหมดคาราโอเกะ** — แสดงเนื้อเพลงตามเวลาพร้อมคำอ่าน และเปิดตัดเสียงร้องแบบเรียลไทม์ (3-band) ได้ทั้งคอมและมือถือ
+- **เลือกบรรยากาศได้** — ธีมสว่าง/มืด ปกเพลง Full HD พื้นหลังไล่สีตามปกเพลง และเครื่องเล่นเต็มจอ
 
 <details>
 <summary><strong>ดูธีมสว่าง</strong></summary>
@@ -56,7 +56,7 @@
 <details>
 <summary><strong>ติดตั้งบน Windows</strong></summary>
 
-1. [ดาวน์โหลด UtaLune-Setup-1.10.4.exe](https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v1.10.4/UtaLune-Setup-1.10.4.exe) แล้วเปิดไฟล์
+1. [ดาวน์โหลด UtaLune-Setup-1.11.0.exe](https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v1.11.0/UtaLune-Setup-1.11.0.exe) แล้วเปิดไฟล์
 2. ทำตามหน้าต่างติดตั้ง ชุดติดตั้งรวม mpv และ yt-dlp แล้ว
 3. เปิด Uta Lune แล้ววางลิงก์ YouTube เพื่อเพิ่มเพลง
 
@@ -69,9 +69,9 @@ Windows อาจแสดง SmartScreen เนื่องจากตัว�
 <details>
 <summary><strong>ติดตั้งบน Android</strong></summary>
 
-1. [ดาวน์โหลด UtaLune-1.10.4.apk](https://github.com/RyuJirayu123/UtaLune/releases/download/android-v1.10.4/UtaLune-1.10.4.apk) บนมือถือ
+1. [ดาวน์โหลด UtaLune-1.11.0.apk](https://github.com/RyuJirayu123/UtaLune/releases/download/android-v1.11.0/UtaLune-1.11.0.apk) บนมือถือ
 2. เปิดไฟล์และอนุญาตการติดตั้งแอปจากแหล่งนี้เมื่อ Android ขอ
-3. กด **เพิ่มลิงก์** พิมพ์ชื่อเพลงหรือศิลปิน แล้วกด **ต่อไป** เพื่อค้นหาบน YouTube จากในแอป ช่องเดียวกันใช้วางลิงก์เพลงหรือเพลย์ลิสต์ได้
+3. กด **เพิ่มเพลง** พิมพ์ชื่อเพลงหรือศิลปิน แล้วกด **ต่อไป** เพื่อค้นหาบน YouTube จากในแอป ช่องเดียวกันใช้วางลิงก์เพลงหรือเพลย์ลิสต์ได้
 
 รุ่น 1.2.0 ขึ้นไปใช้ signing key เดียวกัน จึงติดตั้งอัปเดตทับได้ สำหรับรุ่นก่อน 1.2.0 ให้ส่งออกเพลย์ลิสต์ก่อนถอนรุ่นเก่าแล้วติดตั้งรุ่นใหม่
 
