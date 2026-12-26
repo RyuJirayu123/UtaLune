@@ -9,12 +9,12 @@
 
 <p align="center">
   <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v2.2.2/UtaLune-Setup-2.2.2.exe"><img src="media/download-windows.png" alt="ดาวน์โหลดตัวติดตั้ง Windows" width="256"></a>
-  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.0.0/UtaLune-2.0.0.apk"><img src="media/download-android.png" alt="ดาวน์โหลด Android APK" width="256"></a>
+  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.0.1/UtaLune-2.0.1.apk"><img src="media/download-android.png" alt="ดาวน์โหลด Android APK" width="256"></a>
 </p>
 
 <p align="center">
   <strong>Windows v2.2.2</strong> (Rust + Tauri v2 + Three.js) · Windows 10/11 64-bit<br>
-  <strong>Android v2.0.0</strong> (Native ExoPlayer + Liquid Aurora 3D) · Android 8.0 ขึ้นไป<br>
+  <strong>Android v2.0.1</strong> (Native ExoPlayer + Liquid Aurora 3D) · Android 8.0 ขึ้นไป<br>
   <a href="https://github.com/RyuJirayu123/UtaLuna">ซอร์สโค้ด (GPL-3.0)</a> ·
   <a href="https://github.com/RyuJirayu123/UtaLune/releases/latest">มีอะไรใหม่</a> ·
   <a href="https://github.com/RyuJirayu123/UtaLune/releases">ดูทุกรุ่น</a> ·
@@ -63,9 +63,9 @@
 </details>
 
 <details>
-<summary><strong>ติดตั้งบน Android (v2.0.0)</strong></summary>
+<summary><strong>ติดตั้งบน Android (v2.0.1)</strong></summary>
 
-1. [ดาวน์โหลด UtaLune-2.0.0.apk](https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.0.0/UtaLune-2.0.0.apk) บนมือถือ
+1. [ดาวน์โหลด UtaLune-2.0.1.apk](https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.0.1/UtaLune-2.0.1.apk) บนมือถือ
 2. เปิดไฟล์และอนุญาตการติดตั้งแอปจากแหล่งนี้
 3. รุ่น 1.2.0 ขึ้นไปใช้ signing key เดียวกัน สามารถอัปเดตทับได้ทันทีโดยเพลย์ลิสต์ไม่หาย
 
