@@ -1,28 +1,86 @@
-Uta Lune includes the following third-party software in its Windows installer.
+Uta Lune — Third-Party Software Notices and Licenses
+====================================================
 
-mpv — media player (mpv.exe, d3dcompiler_43.dll)
-  License: GNU GPL v2 or later (parts LGPL)
-  Source code: https://github.com/mpv-player/mpv
-  Windows build: https://github.com/shinchiro/mpv-winbuild-cmake
+Uta Lune is licensed under the GNU General Public License v3.0 (see LICENSE).
+Corresponding source code for Uta Lune is publicly available at:
+  https://github.com/RyuJirayu123/UtaLuna
 
-yt-dlp — YouTube stream extractor (yt-dlp.exe)
-  License: The Unlicense
-  Source code: https://github.com/yt-dlp/yt-dlp
+This software redistributes or uses the following open-source components:
 
-The Android app uses:
-  AndroidX Media3 (Apache License 2.0) — https://github.com/androidx/media
-  Material Components for Android (Apache License 2.0) — https://github.com/material-components/material-components-android
-  youtubedl-android (GPL-3.0) — https://github.com/JunkFood02/youtubedl-android
+------------------------------------------------------------------------
+1. Windows Runtime Components (bundled in Windows installer)
+------------------------------------------------------------------------
 
-Online services used at runtime:
-  YouTube (streams, oEmbed titles, thumbnails), LRCLIB (lyrics, https://lrclib.net),
-  Google dictionary endpoint (romanized readings), Supabase (optional playlist sync).
-Icons: Material Design Icons / Material Symbols (Apache License 2.0).
+mpv (mpv.exe, d3dcompiler_43.dll)
+  License: GNU GPL v2 or later (with LGPL v2.1+ components)
+  Upstream source: https://github.com/mpv-player/mpv
+  Windows build & FFmpeg/librubberband build recipes:
+    https://github.com/shinchiro/mpv-winbuild-cmake
+  Included libraries inside mpv build include FFmpeg (GPL v2+/LGPL v2.1+,
+  https://ffmpeg.org) and Rubber Band Library (GPL v2+,
+  https://breakfastquay.com/rubberband/).
 
-Bundled typefaces (SIL Open Font License 1.1):
-  Noto Looped Thai — https://github.com/notofonts/noto-fonts
-  Source Serif 4 — https://github.com/adobe-fonts/source-serif
-  IBM Plex Mono — https://github.com/google/fonts/tree/main/ofl/ibmplexmono
-  Anuphan — https://github.com/cadsondemak/Anuphan
-  Noto Sans JP — https://github.com/notofonts/noto-cjk
-  License texts are included in fonts/ on Windows and assets/fonts/ on Android.
+yt-dlp (yt-dlp.exe)
+  License: The Unlicense (Public Domain)
+  Upstream source: https://github.com/yt-dlp/yt-dlp
+
+------------------------------------------------------------------------
+2. Windows Application Framework & UI Libraries (v2.x)
+------------------------------------------------------------------------
+
+Tauri v2 — https://github.com/tauri-apps/tauri (MIT / Apache-2.0)
+Rust standard ecosystem crates (tokio, reqwest, serde, windows-rs, regex,
+  uuid, sha2, base64, chrono, urlencoding) — MIT / Apache-2.0
+React 19 — https://github.com/facebook/react (MIT)
+Three.js — https://github.com/mrdoob/three.js (MIT)
+Tailwind CSS — https://github.com/tailwindlabs/tailwindcss (MIT)
+Lucide Icons — https://github.com/lucide-icons/lucide (ISC)
+
+------------------------------------------------------------------------
+3. Optional Local AI Features (NOT bundled; user-installed Python packages
+   and runtime-downloaded open models)
+------------------------------------------------------------------------
+
+faster-whisper / OpenAI Whisper — MIT License
+  https://github.com/SYSTRAN/faster-whisper
+  https://github.com/openai/whisper
+ONNX Runtime DirectML — MIT License
+  https://github.com/microsoft/onnxruntime
+UVR MDX-Net (UVR-MDX-NET-Inst_HQ_4.onnx) — MIT License
+  https://github.com/Anjok07/ultimatevocalremovergui
+
+------------------------------------------------------------------------
+4. Android Application Libraries
+------------------------------------------------------------------------
+
+AndroidX Media3 (ExoPlayer / MediaSession) — Apache License 2.0
+  https://github.com/androidx/media
+Material Components for Android — Apache License 2.0
+  https://github.com/material-components/material-components-android
+youtubedl-android — GNU GPL v3.0
+  https://github.com/JunkFood02/youtubedl-android
+Material Design Icons / Material Symbols — Apache License 2.0
+
+------------------------------------------------------------------------
+5. Bundled Typefaces (SIL Open Font License 1.1)
+------------------------------------------------------------------------
+
+Noto Looped Thai — https://github.com/notofonts/noto-fonts
+Source Serif 4 — https://github.com/adobe-fonts/source-serif
+IBM Plex Mono — https://github.com/google/fonts/tree/main/ofl/ibmplexmono
+Anuphan — https://github.com/cadsondemak/Anuphan
+Noto Sans JP — https://github.com/notofonts/noto-cjk
+
+Full OFL license texts are included in public/fonts/ (Windows v2) and
+assets/fonts/ (Android).
+
+------------------------------------------------------------------------
+6. Online Metadata & Optional Services Used at Runtime
+------------------------------------------------------------------------
+
+- LRCLIB (https://lrclib.net) — community-contributed synchronized lyrics
+- Public oEmbed / video metadata & captions accessed directly by the user's device
+- Supabase (optional cloud playlist sync storing only playlist names & links)
+
+Uta Lune does not host, store, or redistribute any copyrighted audio or
+video files. All trademarks belong to their respective owners.
