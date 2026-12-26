@@ -9,12 +9,12 @@
 
 <p align="center">
   <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v2.2.2/UtaLune-Setup-2.2.2.exe"><img src="media/download-windows.png" alt="ดาวน์โหลดตัวติดตั้ง Windows" width="256"></a>
-  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.0.1/UtaLune-2.0.1.apk"><img src="media/download-android.png" alt="ดาวน์โหลด Android APK" width="256"></a>
+  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.1.0/UtaLune-2.1.0.apk"><img src="media/download-android.png" alt="ดาวน์โหลด Android APK" width="256"></a>
 </p>
 
 <p align="center">
   <strong>Windows v2.2.2</strong> (Rust + Tauri v2 + Three.js) · Windows 10/11 64-bit<br>
-  <strong>Android v2.0.1</strong> (Native ExoPlayer + Liquid Aurora 3D) · Android 8.0 ขึ้นไป<br>
+  <strong>Android v2.1.0</strong> (Native ExoPlayer + On-Device AI Karaoke + Liquid Aurora 3D) · Android 8.0 ขึ้นไป<br>
   <a href="https://github.com/RyuJirayu123/UtaLuna">ซอร์สโค้ด (GPL-3.0)</a> ·
   <a href="https://github.com/RyuJirayu123/UtaLune/releases/latest">มีอะไรใหม่</a> ·
   <a href="https://github.com/RyuJirayu123/UtaLune/releases">ดูทุกรุ่น</a> ·
@@ -39,7 +39,7 @@
 - **คาราโอเกะ Pro + AI สตูดิโอ (GPU)** — ตัดเสียงร้องเรียลไทม์ 0–100%, ปรับคีย์ −6..+6 และแยกเสียงร้อง FLAC คู่ด้วย AI DirectML บน Windows
 - **EQ 3 แบนด์สด + ปุ่มรีเซ็ต EQ + Sleep Timer** — ปรับฟังผลทันทีพร้อมตั้งเวลาปิดแบบค่อยๆ เฟดเสียง 8 วินาที
 - **Floating Always-on-Top Mini Player (Windows)** — หน้าต่างลอยใสบนสุด มีโหมดการ์ดเต็ม/ย่อขนาดคงที่ คลื่นเสียงสด เนื้อเพลง+คำอ่าน และแถบเลื่อนเวลา
-- **Android v2.0.0 โฉมใหม่** — Liquid Aurora 60fps + โบเก้ตามจังหวะเบส, ปกอัลบั้ม 3D 1:1, คลื่น 28 แท่ง + Dynamic AGC และแท่นควบคุมกระจกฝ้า เล่นปิดหน้าจอเสถียรด้วย Media3 ExoPlayer
+- **Android v2.1.0 โฉมใหม่ + AI แยกเสียงบนมือถือ** — Liquid Aurora 60fps + โบเก้ตามจังหวะเบส, ปกอัลบั้ม 3D 1:1, คลื่น 28 แท่ง + Dynamic AGC, **AI แยกเสียงร้อง (MDX-Net ONNX) บนมือถือโดยตรง** พร้อมปรับเสียงร้องไกด์ 0–100% + คีย์เพลง −6..+6 และแท่นควบคุมกระจกฝ้า เล่นปิดหน้าจอเสถียรด้วย Media3 ExoPlayer
 - **ซิงก์เพลย์ลิสต์ข้ามเครื่อง** — เข้าสู่ระบบด้วย Google (ไม่บังคับ) เพื่อซิงก์เพลย์ลิสต์ระหว่าง Windows และ Android
 
 <details>
@@ -63,9 +63,9 @@
 </details>
 
 <details>
-<summary><strong>ติดตั้งบน Android (v2.0.1)</strong></summary>
+<summary><strong>ติดตั้งบน Android (v2.1.0)</strong></summary>
 
-1. [ดาวน์โหลด UtaLune-2.0.1.apk](https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.0.1/UtaLune-2.0.1.apk) บนมือถือ
+1. [ดาวน์โหลด UtaLune-2.1.0.apk](https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.1.0/UtaLune-2.1.0.apk) บนมือถือ
 2. เปิดไฟล์และอนุญาตการติดตั้งแอปจากแหล่งนี้
 3. รุ่น 1.2.0 ขึ้นไปใช้ signing key เดียวกัน สามารถอัปเดตทับได้ทันทีโดยเพลย์ลิสต์ไม่หาย
 
