@@ -8,12 +8,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v2.2.2/UtaLune-Setup-2.2.2.exe"><img src="media/download-windows.png" alt="ดาวน์โหลดตัวติดตั้ง Windows" width="256"></a>
+  <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v2.3.0/UtaLune-Setup-2.3.0.exe"><img src="media/download-windows.png" alt="ดาวน์โหลดตัวติดตั้ง Windows" width="256"></a>
   <a href="https://github.com/RyuJirayu123/UtaLune/releases/download/android-v2.1.0/UtaLune-2.1.0.apk"><img src="media/download-android.png" alt="ดาวน์โหลด Android APK" width="256"></a>
 </p>
 
 <p align="center">
-  <strong>Windows v2.2.2</strong> (Rust + Tauri v2 + Three.js) · Windows 10/11 64-bit<br>
+  <strong>Windows v2.3.0</strong> (Rust + Tauri v2 + Three.js + โหมดเกม) · Windows 10/11 64-bit<br>
   <strong>Android v2.1.0</strong> (Native ExoPlayer + On-Device AI Karaoke + Liquid Aurora 3D) · Android 8.0 ขึ้นไป<br>
   <a href="https://github.com/RyuJirayu123/UtaLuna">ซอร์สโค้ด (GPL-3.0)</a> ·
   <a href="https://github.com/RyuJirayu123/UtaLune/releases/latest">มีอะไรใหม่</a> ·
@@ -34,7 +34,7 @@
   </tr>
 </table>
 
-- **เบาและลื่นด้วย Rust + Tauri v2 (Windows)** — ใช้ RAM ตอนเปิดเพียง ~40 MB พร้อมเวที **Three.js Liquid GLSL Aurora 60fps** + การ์ดปก 3D เอียงตามเมาส์ + คลื่นสเปกตรัมโค้ง 32 แท่งจาก WASAPI สด
+- **เบาและลื่นด้วย Rust + Tauri v2 + 🎮 โหมดเกม (Windows)** — ใช้ RAM เพียง ~40 MB มีเวที **Three.js Liquid GLSL Aurora 60fps** และปุ่ม **🎮 โหมดเกม (`G`)** ที่ปิด 3D, หยุด WASAPI 0%, ปิด DWM blur/animation, ลดการอัปเดต UI เหลือ 1Hz และลด Priority ฝั่ง UI เพื่อให้เล่นเกมได้ลื่นไม่แลคโดยเสียงเพลงยังชัดไม่สะดุด
 - **เนื้อเพลง Apple Music Sing + คำอ่าน Romaji** — ดึงเนื้อจาก LRCLIB อัตโนมัติ พร้อมระบบสำรอง **ดึงซับ YouTube (CC) ภาษาต้นฉบับ**, **วางไฟล์ `.lrc` เอง**, และ **AI ถอดซับ Whisper GPU** (Windows)
 - **คาราโอเกะ Pro + AI สตูดิโอ (GPU)** — ตัดเสียงร้องเรียลไทม์ 0–100%, ปรับคีย์ −6..+6 และแยกเสียงร้อง FLAC คู่ด้วย AI DirectML บน Windows
 - **EQ 3 แบนด์สด + ปุ่มรีเซ็ต EQ + Sleep Timer** — ปรับฟังผลทันทีพร้อมตั้งเวลาปิดแบบค่อยๆ เฟดเสียง 8 วินาที
@@ -52,9 +52,9 @@
 ## วิธีติดตั้ง
 
 <details>
-<summary><strong>ติดตั้งบน Windows (v2.2.2)</strong></summary>
+<summary><strong>ติดตั้งบน Windows (v2.3.0)</strong></summary>
 
-1. [ดาวน์โหลด UtaLune-Setup-2.2.2.exe](https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v2.2.2/UtaLune-Setup-2.2.2.exe) แล้วเปิดไฟล์
+1. [ดาวน์โหลด UtaLune-Setup-2.3.0.exe](https://github.com/RyuJirayu123/UtaLune/releases/download/windows-v2.3.0/UtaLune-Setup-2.3.0.exe) แล้วเปิดไฟล์
 2. ทำตามหน้าต่างติดตั้ง (ติดตั้งแบบรายผู้ใช้ ไม่ต้องใช้สิทธิ์ Admin · ถอนการติดตั้งได้จาก Settings → Apps)
 3. เปิด Uta Lune แล้วพิมพ์ชื่อเพลงหรือวางลิงก์ในช่องค้นหาด้านบน
 
@@ -81,6 +81,7 @@
 | `Ctrl + F` | กรองเพลงในเพลย์ลิสต์ |
 | `L` | เปิด / ปิดหน้าเนื้อเพลง |
 | `M` | เปิดหน้าต่างลอย Mini Player |
+| `G` | เปิด / ปิด โหมดเกม (ลดภาระ GPU & CPU) |
 | `S` / `R` | สลับสุ่มเพลง / เล่นซ้ำ |
 
 ---
